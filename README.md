@@ -1,5 +1,7 @@
 # Ut99py
 
+I, Darío Clavijo can only take credit for prompting several LLMs to make this piece of work.
+
 Pure Python implementation of the Unreal Tournament 99 game engine with OpenGL/Vulkan graphics rendering.
 
 ## Status
